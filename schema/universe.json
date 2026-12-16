@@ -1,6 +1,6 @@
 {
   "$comment": "台股市值前 60 大 — 由 twse_pipeline.universe_rank 每交易日重排，勿手改。前端顯示前 displayCount 檔（snapshot 另依當日市值重排）；其餘供回測選股池。sharesOutstandingM = 已發行普通股數（百萬股）。",
-  "rankedAt": "2026-12-15",
+  "rankedAt": "2026-12-16",
   "displayCount": 20,
   "constituents": [
     {
@@ -39,6 +39,11 @@
       "sharesOutstandingM": 7930.822
     },
     {
+      "code": "2412",
+      "name": "中華電",
+      "sharesOutstandingM": 7757.447
+    },
+    {
       "code": "2882",
       "name": "國泰金",
       "sharesOutstandingM": 14669.21
@@ -47,11 +52,6 @@
       "code": "2383",
       "name": "台光電",
       "sharesOutstandingM": 358.321
-    },
-    {
-      "code": "2412",
-      "name": "中華電",
-      "sharesOutstandingM": 7757.447
     },
     {
       "code": "2891",
@@ -69,14 +69,14 @@
       "sharesOutstandingM": 12569.52
     },
     {
-      "code": "3037",
-      "name": "欣興",
-      "sharesOutstandingM": 1643.873
-    },
-    {
       "code": "2408",
       "name": "南亞科",
       "sharesOutstandingM": 3450.206
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "sharesOutstandingM": 1643.873
     },
     {
       "code": "2345",
@@ -89,6 +89,11 @@
       "sharesOutstandingM": 394.479
     },
     {
+      "code": "3443",
+      "name": "創意",
+      "sharesOutstandingM": 134.012
+    },
+    {
       "code": "6669",
       "name": "緯穎",
       "sharesOutstandingM": 584.025
@@ -97,11 +102,6 @@
       "code": "2885",
       "name": "元大金",
       "sharesOutstandingM": 13864.396
-    },
-    {
-      "code": "3443",
-      "name": "創意",
-      "sharesOutstandingM": 134.012
     },
     {
       "code": "2887",
@@ -119,6 +119,11 @@
       "sharesOutstandingM": 14833.378
     },
     {
+      "code": "2327",
+      "name": "國巨",
+      "sharesOutstandingM": 2063.128
+    },
+    {
       "code": "6505",
       "name": "台塑化",
       "sharesOutstandingM": 9525.96
@@ -127,11 +132,6 @@
       "code": "2884",
       "name": "玉山金",
       "sharesOutstandingM": 17723.51
-    },
-    {
-      "code": "2327",
-      "name": "國巨",
-      "sharesOutstandingM": 2063.128
     },
     {
       "code": "2395",
@@ -149,9 +149,9 @@
       "sharesOutstandingM": 15422.169
     },
     {
-      "code": "2059",
-      "name": "川湖",
-      "sharesOutstandingM": 95.297
+      "code": "2603",
+      "name": "長榮",
+      "sharesOutstandingM": 2165.043
     },
     {
       "code": "2357",
@@ -159,14 +159,9 @@
       "sharesOutstandingM": 742.76
     },
     {
-      "code": "2603",
-      "name": "長榮",
-      "sharesOutstandingM": 2165.043
-    },
-    {
-      "code": "3008",
-      "name": "大立光",
-      "sharesOutstandingM": 130.798
+      "code": "2059",
+      "name": "川湖",
+      "sharesOutstandingM": 95.297
     },
     {
       "code": "6446",
@@ -174,19 +169,24 @@
       "sharesOutstandingM": 422.443
     },
     {
+      "code": "3008",
+      "name": "大立光",
+      "sharesOutstandingM": 130.798
+    },
+    {
       "code": "2892",
       "name": "第一金",
       "sharesOutstandingM": 14379.469
     },
     {
-      "code": "3231",
-      "name": "緯創",
-      "sharesOutstandingM": 3429.842
-    },
-    {
       "code": "3045",
       "name": "台灣大",
       "sharesOutstandingM": 3723.431
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "sharesOutstandingM": 3429.842
     },
     {
       "code": "7769",
@@ -199,14 +199,14 @@
       "sharesOutstandingM": 16974.612
     },
     {
-      "code": "2344",
-      "name": "華邦電",
-      "sharesOutstandingM": 4720.491
-    },
-    {
       "code": "1216",
       "name": "統一",
       "sharesOutstandingM": 5682.015
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "sharesOutstandingM": 4720.491
     },
     {
       "code": "2301",
@@ -214,14 +214,14 @@
       "sharesOutstandingM": 2276.108
     },
     {
-      "code": "2360",
-      "name": "致茂",
-      "sharesOutstandingM": 425.246
-    },
-    {
       "code": "5880",
       "name": "合庫金",
       "sharesOutstandingM": 16072.96
+    },
+    {
+      "code": "2360",
+      "name": "致茂",
+      "sharesOutstandingM": 425.246
     },
     {
       "code": "4904",
@@ -229,14 +229,14 @@
       "sharesOutstandingM": 3607.705
     },
     {
-      "code": "1301",
-      "name": "台塑",
-      "sharesOutstandingM": 6365.741
-    },
-    {
       "code": "3661",
       "name": "世芯-KY",
       "sharesOutstandingM": 86.41
+    },
+    {
+      "code": "1301",
+      "name": "台塑",
+      "sharesOutstandingM": 6365.741
     },
     {
       "code": "2368",
@@ -249,14 +249,14 @@
       "sharesOutstandingM": 515.513
     },
     {
-      "code": "8046",
-      "name": "南電",
-      "sharesOutstandingM": 646.165
-    },
-    {
       "code": "1326",
       "name": "台化",
       "sharesOutstandingM": 5861.186
+    },
+    {
+      "code": "8046",
+      "name": "南電",
+      "sharesOutstandingM": 646.165
     },
     {
       "code": "4958",
@@ -289,14 +289,14 @@
       "sharesOutstandingM": 7989.197
     },
     {
-      "code": "3189",
-      "name": "景碩",
-      "sharesOutstandingM": 526.9
-    },
-    {
       "code": "6770",
       "name": "力積電",
       "sharesOutstandingM": 4719.067
+    },
+    {
+      "code": "3189",
+      "name": "景碩",
+      "sharesOutstandingM": 526.9
     },
     {
       "code": "2449",
