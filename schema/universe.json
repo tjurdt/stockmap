@@ -39,6 +39,11 @@
       "sharesOutstandingM": 7930.822
     },
     {
+      "code": "2383",
+      "name": "台光電",
+      "sharesOutstandingM": 358.321
+    },
+    {
       "code": "2412",
       "name": "中華電",
       "sharesOutstandingM": 7757.447
@@ -49,19 +54,14 @@
       "sharesOutstandingM": 14669.21
     },
     {
-      "code": "2383",
-      "name": "台光電",
-      "sharesOutstandingM": 358.321
+      "code": "2382",
+      "name": "廣達",
+      "sharesOutstandingM": 4107.627
     },
     {
       "code": "2891",
       "name": "中信金",
       "sharesOutstandingM": 19675.933
-    },
-    {
-      "code": "2382",
-      "name": "廣達",
-      "sharesOutstandingM": 4107.627
     },
     {
       "code": "2303",
@@ -144,16 +144,6 @@
       "sharesOutstandingM": 14056.135
     },
     {
-      "code": "2890",
-      "name": "永豐金",
-      "sharesOutstandingM": 15422.169
-    },
-    {
-      "code": "2603",
-      "name": "長榮",
-      "sharesOutstandingM": 2165.043
-    },
-    {
       "code": "2357",
       "name": "華碩",
       "sharesOutstandingM": 742.76
@@ -164,9 +154,9 @@
       "sharesOutstandingM": 95.297
     },
     {
-      "code": "6446",
-      "name": "藥華藥",
-      "sharesOutstandingM": 422.443
+      "code": "2890",
+      "name": "永豐金",
+      "sharesOutstandingM": 15422.169
     },
     {
       "code": "3008",
@@ -174,19 +164,14 @@
       "sharesOutstandingM": 130.798
     },
     {
-      "code": "2892",
-      "name": "第一金",
-      "sharesOutstandingM": 14379.469
+      "code": "2603",
+      "name": "長榮",
+      "sharesOutstandingM": 2165.043
     },
     {
-      "code": "3045",
-      "name": "台灣大",
-      "sharesOutstandingM": 3723.431
-    },
-    {
-      "code": "3231",
-      "name": "緯創",
-      "sharesOutstandingM": 3429.842
+      "code": "6446",
+      "name": "藥華藥",
+      "sharesOutstandingM": 422.443
     },
     {
       "code": "7769",
@@ -194,14 +179,14 @@
       "sharesOutstandingM": 179.93
     },
     {
-      "code": "2883",
-      "name": "凱基金",
-      "sharesOutstandingM": 16974.612
+      "code": "2892",
+      "name": "第一金",
+      "sharesOutstandingM": 14379.469
     },
     {
-      "code": "1216",
-      "name": "統一",
-      "sharesOutstandingM": 5682.015
+      "code": "3231",
+      "name": "緯創",
+      "sharesOutstandingM": 3429.842
     },
     {
       "code": "2344",
@@ -209,9 +194,24 @@
       "sharesOutstandingM": 4720.491
     },
     {
+      "code": "3045",
+      "name": "台灣大",
+      "sharesOutstandingM": 3723.431
+    },
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "sharesOutstandingM": 16974.612
+    },
+    {
       "code": "2301",
       "name": "光寶科",
       "sharesOutstandingM": 2276.108
+    },
+    {
+      "code": "1216",
+      "name": "統一",
+      "sharesOutstandingM": 5682.015
     },
     {
       "code": "5880",
@@ -224,24 +224,24 @@
       "sharesOutstandingM": 425.246
     },
     {
-      "code": "4904",
-      "name": "遠傳",
-      "sharesOutstandingM": 3607.705
-    },
-    {
       "code": "3661",
       "name": "世芯-KY",
       "sharesOutstandingM": 86.41
     },
     {
-      "code": "1301",
-      "name": "台塑",
-      "sharesOutstandingM": 6365.741
+      "code": "4904",
+      "name": "遠傳",
+      "sharesOutstandingM": 3607.705
     },
     {
       "code": "2368",
       "name": "金像電",
       "sharesOutstandingM": 530.595
+    },
+    {
+      "code": "1301",
+      "name": "台塑",
+      "sharesOutstandingM": 6365.741
     },
     {
       "code": "2379",
@@ -269,24 +269,24 @@
       "sharesOutstandingM": 12060.197
     },
     {
-      "code": "2615",
-      "name": "萬海",
-      "sharesOutstandingM": 2806.146
-    },
-    {
       "code": "3034",
       "name": "聯詠",
       "sharesOutstandingM": 611.511
     },
     {
-      "code": "3665",
-      "name": "貿聯-KY",
-      "sharesOutstandingM": 199.578
+      "code": "2615",
+      "name": "萬海",
+      "sharesOutstandingM": 2806.146
     },
     {
       "code": "3481",
       "name": "群創",
-      "sharesOutstandingM": 7989.197
+      "sharesOutstandingM": 8024.373
+    },
+    {
+      "code": "3665",
+      "name": "貿聯-KY",
+      "sharesOutstandingM": 199.578
     },
     {
       "code": "6770",

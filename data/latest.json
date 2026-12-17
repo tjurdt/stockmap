@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "asOf": "2026-12-17",
- "generatedAt": "2026-12-17T19:39:30+08:00",
+ "generatedAt": "2026-12-17T23:16:32+08:00",
  "histLen": 400,
  "universeDisplayCount": 20,
  "stocks": [
@@ -794,7 +794,7 @@
    "name": "群創",
    "close": 32.05,
    "chgPct": 1.4241,
-   "mcap": 2560.54,
+   "mcap": 2571.81,
    "value": 30.8567,
    "pe": 18.27,
    "pb": 1.08,
