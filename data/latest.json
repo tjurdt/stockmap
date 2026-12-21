@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "asOf": "2026-12-21",
- "generatedAt": "2026-12-21T20:55:33+08:00",
+ "generatedAt": "2026-12-22T02:03:09+08:00",
  "histLen": 400,
  "universeDisplayCount": 20,
  "stocks": [
@@ -164,7 +164,7 @@
    "name": "聯電",
    "close": 88.6,
    "chgPct": 3.0233,
-   "mcap": 11136.59,
+   "mcap": 11160.6,
    "value": 75.6035,
    "pe": 12.7,
    "pb": 2.29,
@@ -318,7 +318,7 @@
    "name": "研華",
    "close": 853.0,
    "chgPct": 9.9227,
-   "mcap": 7412.96,
+   "mcap": 7438.86,
    "value": 93.1939,
    "pe": 39.29,
    "pb": 10.77,
@@ -846,5 +846,5 @@
    "mom121": -27.434
   }
  ],
- "universeRankedAt": "2026-12-18"
+ "universeRankedAt": "2026-12-22"
 }
