@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "asOf": "2026-12-24",
- "generatedAt": "2026-12-25T20:07:48+08:00",
+ "generatedAt": "2026-12-25T23:52:54+08:00",
  "histLen": 400,
  "universeDisplayCount": 20,
  "stocks": [
@@ -808,7 +808,7 @@
    "name": "貿聯-KY",
    "close": 1150.0,
    "chgPct": 0.4367,
-   "mcap": 2295.15,
+   "mcap": 2296.79,
    "value": 32.9151,
    "pe": 18.68,
    "pb": 3.43,
@@ -846,5 +846,5 @@
    "mom121": -10.556
   }
  ],
- "universeRankedAt": "2026-12-24"
+ "universeRankedAt": "2026-12-25"
 }
