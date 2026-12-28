@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "asOf": "2026-12-28",
- "generatedAt": "2026-12-28T22:10:02+08:00",
+ "generatedAt": "2026-12-29T03:19:00+08:00",
  "histLen": 400,
  "universeDisplayCount": 20,
  "stocks": [
@@ -846,5 +846,5 @@
    "mom121": -15.695
   }
  ],
- "universeRankedAt": "2026-12-25"
+ "universeRankedAt": "2026-12-29"
 }
