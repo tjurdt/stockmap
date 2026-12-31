@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "asOf": "2026-12-31",
- "generatedAt": "2026-12-31T21:02:02+08:00",
+ "generatedAt": "2027-01-01T00:37:26+08:00",
  "histLen": 400,
  "universeDisplayCount": 20,
  "stocks": [
@@ -472,7 +472,7 @@
    "name": "緯創",
    "close": 150.5,
    "chgPct": 0.6689,
-   "mcap": 5161.91,
+   "mcap": 5161.85,
    "value": 21.0133,
    "pe": 10.05,
    "pb": 1.92,
@@ -514,7 +514,7 @@
    "name": "瑞昱",
    "close": 959.0,
    "chgPct": 4.5802,
-   "mcap": 4943.77,
+   "mcap": 4944.09,
    "value": 109.6573,
    "pe": 31.7,
    "pb": 8.64,
@@ -846,5 +846,5 @@
    "mom121": -4.666
   }
  ],
- "universeRankedAt": "2026-12-31"
+ "universeRankedAt": "2027-01-01"
 }
